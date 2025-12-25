@@ -1,0 +1,9 @@
+# Coding rules
+
+- Keep functions small; single responsibility
+- Prefer explicit names over cleverness
+- Avoid hidden state / globals
+- Add tests for new behavior
+- Don’t add dependencies without approval
+- Keep errors actionable (include context)
+

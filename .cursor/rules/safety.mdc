@@ -1,0 +1,7 @@
+# Safety & security rules
+
+- Never output or request secrets
+- Do not weaken auth/authz, crypto, input validation, or logging
+- No network calls added without explicit requirement
+- If code touches security boundaries, propose ADR + get review
+

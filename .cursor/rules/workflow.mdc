@@ -1,0 +1,9 @@
+# Workflow rules
+
+- Operate spec-first: PRODUCT.md then TECH_SPEC.md then tasks
+- One task per branch/PR
+- Only touch files relevant to the task
+- Prefer minimal diffs over refactors
+- Always produce: plan → patch → prove
+- Always end with: summary + risk + how to test
+
